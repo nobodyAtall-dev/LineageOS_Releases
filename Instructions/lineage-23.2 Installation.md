@@ -1,6 +1,6 @@
 # Install LineageOS 23.2 from HyperOS 3
 
-For the Redmi Note 17 5G (`mist`). Start on HyperOS 3 Global `OS3.0.304.0.WPUMIXM` with an unlocked bootloader. **Back up your files. A clean install erases user data.**
+For the Redmi Note 17 5G (`mist`). Start on Latest HyperOS 3 Global `OS3.0.304.0.WPUMIXM` with an unlocked bootloader. **Back up your files. A clean install erases user data.**
 
 1. Download `vendor_boot.img`, `recovery.img`, and either the Vanilla or GApps ZIP from the same [release](https://github.com/nobodyAtall-dev/LineageOS_Releases/releases).
 2. Power off the phone, hold **Volume Down + Power** to enter Fastboot, and connect USB. Run:
