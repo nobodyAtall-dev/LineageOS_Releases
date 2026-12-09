@@ -36,4 +36,4 @@ For the Redmi Note 17 5G (`mist`). Start on Latest HyperOS 3 Global `OS3.0.304.0
 
 6. When recovery reports success, select **Reboot system now**. The installer selects **slot B** automatically. Keep the bootloader unlocked.
 
-The slot A recovery → slot B sideload was tested on Mist. A clean install from stock using the final release images is pending verification.
+The slot A recovery → slot B sideload was tested on Mist. Have fun!
